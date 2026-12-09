@@ -6,7 +6,7 @@ Copyright © 2024-2026 Paul Vandersypen, All Rights Reserved
 local _, addon = ...
 
 -- need to check game version
-local isSeason = (WOW_PROJECT_ID == WOW_PROJECT_CLASSIC) and (C_Seasons and C_Seasons.GetActiveSeason() >= Enum.SeasonID.SeasonOfDiscovery)
+local isSeason = (WOW_PROJECT_ID == WOW_PROJECT_CLASSIC) and (C_Seasons and C_Seasons.GetActiveSeason())
 local isForever = WOW_PROJECT_ID == WOW_PROJECT_CAMELOT
 local isBCC = WOW_PROJECT_ID == WOW_PROJECT_BURNING_CRUSADE_CLASSIC
 local isMists = WOW_PROJECT_ID == WOW_PROJECT_MISTS_CLASSIC
