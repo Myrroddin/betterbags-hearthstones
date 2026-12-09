@@ -6,7 +6,7 @@ Copyright © 2024-2026 Paul Vandersypen, All Rights Reserved
 local _, addon = ...
 
 -- need to check game version
-local isSoD = (WOW_PROJECT_ID == WOW_PROJECT_CLASSIC) and (C_Seasons and C_Seasons.GetActiveSeason() == Enum.SeasonID.SeasonOfDiscovery)
+local isSeason = (WOW_PROJECT_ID == WOW_PROJECT_CLASSIC) and (C_Seasons and C_Seasons.GetActiveSeason() >= Enum.SeasonID.SeasonOfDiscovery)
 local isForever = WOW_PROJECT_ID == WOW_PROJECT_CAMELOT
 local isBCC = WOW_PROJECT_ID == WOW_PROJECT_BURNING_CRUSADE_CLASSIC
 local isMists = WOW_PROJECT_ID == WOW_PROJECT_MISTS_CLASSIC
@@ -41,14 +41,14 @@ database[22631] 	= true	-- Atiesh, Greatstaff of the Guardian (Priest)
 database[22632] 	= true	-- Atiesh, Greatstaff of the Guardian (Druid)
 
 -- add items unique to Season of Discovery
-if isSoD then
+if isSeason then
 	database[208425]	= true	-- Shiny Archaic Vestige
 	database[216494]	= true	-- Aragriar's Whimsical World Warper
 	database[238734]	= true	-- Tinkerbox: Teleport
 end
 
 -- add items shared by Season of Discovery and Forever
-if isSoD or isForever then
+if isSeason or isForever then
 	database[213548]	= true	-- Scroll of Liminal Passage
 	database[238781]	= true	-- Semisafe Transporter: New Avalon
 end
@@ -206,6 +206,7 @@ if isStandard then
 	database[132120]	= true	-- Stormwind Portal Stone
 	database[132517]	= true	-- Intra-Dalaran Wormhole Generator
 	database[132523]	= true	-- Reaves Battery
+	database[136849]	= true	-- Nature's Beacon
 	database[138448]	= true	-- Emblem of Margoss
 	database[139590]	= true	-- Scroll of Teleport: Ravenholdt
 	database[139599]	= true	-- Empowered Ring of the Kirin Tor
@@ -331,10 +332,17 @@ if isStandard then
 	database[258736]	= true	-- Scroll of Town Portal: Masters' Perch
 	database[263489]	= true	-- Naaru's Enfold
 	database[263933]	= true	-- Preyseeker's Hearthstone
+	database[264367]	= true	-- Mycomancer's Hearthspore
 	database[265100]	= true	-- Corewarden's Hearthstone
 	database[266370]	= true	-- Dundun's Abundant Travel Method
+	database[276371]	= true	-- Lightveil Recall Beacon (toy)
+	database[276372]	= true	-- Lightveil Recall Beacon (Naigtal quest item)
+	database[276373]	= true	-- Lightveil Recall Beacon (Val quest item)
 	database[279550]	= true	-- Potion of Venomous Return
+	database[281136]	= true	-- Hiveborne Hearthstone
 	database[281615]	= true	-- Shadeweaver's Hearthstone
+	database[286643]	= true	-- Kinduru's Spiriting Quill
+	database[288912]	= true	-- Wood-Cursed Hearthstone
 end
 
 -- return data to main file
