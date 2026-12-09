@@ -44,12 +44,12 @@ database[22632] 	= true	-- Atiesh, Greatstaff of the Guardian (Druid)
 if isSoD then
 	database[208425]	= true	-- Shiny Archaic Vestige
 	database[216494]	= true	-- Aragriar's Whimsical World Warper
+	database[238734]	= true	-- Tinkerbox: Teleport
 end
 
 -- add items shared by Season of Discovery and Forever
 if isSoD or isForever then
 	database[213548]	= true	-- Scroll of Liminal Passage
-	database[238734]	= true	-- Tinkerbox: Teleport
 	database[238781]	= true	-- Semisafe Transporter: New Avalon
 end
 
@@ -61,6 +61,7 @@ if isForever then
 	database[260821]	= true	-- EZ and SAF Field Transporter: Mt. Hyjal
 	database[260823]	= true	-- Dimensional Transporter - Mt. Hyjal
 	database[260830]	= true	-- SAF-T Teleport
+	database[284163]	= true	-- Scarlet Hearthstone
 end
 
 -- add items for Burning Crusade Classic, Mists Classic, and retail
